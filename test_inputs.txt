@@ -1,0 +1,25 @@
+
+## test_inputs.txt
+
+```text
+Test Case 1: Normal Input
+Favorite Food: pizza
+Favorite Color: blue
+
+Test Case 2: Empty Input 
+Favorite Food: [Enter]
+Favorite Food: sushi
+Favorite Color: [Enter]
+Favorite Color: green
+
+Test Case 3: Long Input
+Favorite Food: Spaghetti carbonara with extra cheese
+Favorite Color: Midnight blue
+
+Test Case 4: All Caps
+Favorite Food: BURGER
+Favorite Color: RED
+
+Test Case 5: Mixed Case
+Favorite Food: Pasta
+Favorite Color: BluE
